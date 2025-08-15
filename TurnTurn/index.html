@@ -1,0 +1,156 @@
+<html>
+<head>
+<title>Turn Turn Unblocked - ubg235 GameDistribution</title>
+<meta charset="utf-8"/>
+<meta content="webkit" name="renderer"/>
+<meta content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no" name="viewport"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="true" name="full-screen"/>
+<meta content="true" name="x5-fullscreen"/>
+<meta content="true" name="360-fullscreen"/>
+<meta name="laya" screenorientation="landscape"/>
+<meta content="0" http-equiv="expires"/>
+<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible"/>
+<meta content="0" http-equiv="expires"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<script>
+        window["GD_OPTIONS"] = {                                   
+          "gameId": "faf14d4e5f7247e2b7e8b8fed3e03900",
+          "onEvent": function(event) {
+              switch (event.name) {
+                  case "SDK_GAME_START":
+                      // advertisement done, resume game logic and unmute audio
+                      Laya.SoundManager.setMusicVolume(1);
+                      Laya.SoundManager.setSoundVolume(1);
+                      Laya.stage.renderingEnabled = true;
+                      Laya.timer.resume();
+                      Laya.timer.scale=1;
+                      break;
+                  case "SDK_GAME_PAUSE":
+                      // pause game logic / mute audio
+                      Laya.SoundManager.setMusicVolume(0);
+                      Laya.SoundManager.setSoundVolume(0);
+                      Laya.stage.renderingEnabled=false;
+                      Laya.timer.pause();
+                      Laya.timer.scale=0;
+                      break;
+                  case "SDK_GDPR_TRACKING":
+                      // this event is triggered when your user doesn't want to be tracked
+                      break;
+                  case "SDK_GDPR_TARGETING":
+                      // this event is triggered when your user doesn't want personalised targeting of ads and such
+                      break;
+                  case "AD_SDK_REQUEST_ADS":
+                      break;
+                  case "AD_SDK_FINISHED":
+
+                      break;
+                  case "AD_SDK_ERROR":
+                  case "AD_CANCELED":
+                      
+                      break;
+                  case "SDK_READY":
+                      break;
+              }
+          },
+        };
+        (function(d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s);
+            js.id = id;
+            js.src = 'patch/js/gd-sdk.js?html5.api.gamedistribution.com/main.min.js';
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'gamedistribution-jssdk'));
+    </script>
+</head>
+<body style="overflow:hidden;">
+<script type="text/javascript">
+            window.$T_GAME_VERSION = "1.0.30"
+            window.$T_GAME_ARGS = {};
+            window.$T_PROGRESS = 0;
+
+            function loadLib(url) {
+                var script = document.createElement("script");
+                script.async = false;
+                script.src = url;
+                document.body.appendChild(script);
+            }
+        </script>
+<script>/**
+ * 设置LayaNative屏幕方向，可设置以下值
+ * landscape           横屏
+ * portrait            竖屏
+ * sensor_landscape    横屏(双方向)
+ * sensor_portrait     竖屏(双方向)
+ */
+window.screenOrientation = "sensor_portrait";
+
+ 
+loadLib("libs/min/zip.min.js");
+loadLib("libs/min/laya.core.min.js");//debug
+loadLib("libs/min/laya.ui.min.js");
+loadLib("libs/min/laya.d3.min.js");
+loadLib("libs/min/laya.physics3D.min.js");
+loadLib("libs/min/laya.vconsole.min.js");
+
+
+loadLib("js/bundle.js");
+</script>
+<!-- <style>
+            @font-face {
+                font-family: ziti;
+                src: url("res/Resource2D/ziti.ttf")
+            }
+        </style> -->
+<script>function loadGoogleAnalytics(id) {
+    // Google tag (gtag.js)
+    var firstScript= document.getElementsByTagName("script")[0];
+    newScript= document.createElement("script");
+    newScript.async= "";
+    newScript.src= "https://www.googletagmanager.com/gtag/js?id="+ id;
+    firstScript.parentNode.insertBefore(newScript, firstScript);
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', id);
+}
+
+window.addEventListener("load", function() {
+    if (navigator.webdriver) {
+      console.log('Bot Browser');
+      loadGoogleAnalytics("G-LE1ZGTPC77");
+
+    } else {
+      console.log('Human Browser');
+      loadGoogleAnalytics("G-E7D3EVY6HR");
+    }
+});
+</script>
+<script>function loadJS(FILE_URL, async = true) {
+  let scriptEle = document.createElement("script");
+
+  scriptEle.setAttribute("src", FILE_URL);
+  scriptEle.setAttribute("type", "text/javascript");
+  scriptEle.setAttribute("async", async);
+
+  document.body.appendChild(scriptEle);
+
+  // Success
+  scriptEle.addEventListener("load", () => {
+    console.log("ubg235 served!");
+  });
+
+   // Error
+  scriptEle.addEventListener("error", () => {
+    console.log("ubg235 error!");
+  });
+}
+
+window.addEventListener("load", function () {
+  loadJS("https://www.ubg235.com/js/ubg235_server_v1_0.js", true);
+});
+</script>
+</body>
+</html>
